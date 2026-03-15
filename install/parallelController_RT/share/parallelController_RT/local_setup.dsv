@@ -1,0 +1,3 @@
+source;share/parallelController_RT/environment/ament_prefix_path.sh
+source;share/parallelController_RT/environment/path.sh
+source;share/parallelController_RT/environment/pythonpath.sh

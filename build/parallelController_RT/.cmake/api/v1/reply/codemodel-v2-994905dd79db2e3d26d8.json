@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-bde8defa355e55414443.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "parallelController_RT",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_parallelController_RT_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_parallelController_RT_egg-f382293f51a0bd67f230.json",
+					"name" : "ament_cmake_python_build_parallelController_RT_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_parallelController_RT::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_parallelController_RT-4075a5e124d9550492e5.json",
+					"name" : "ament_cmake_python_copy_parallelController_RT",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "parallelController_RT_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-parallelController_RT_uninstall-31fda803d7c273b60a60.json",
+					"name" : "parallelController_RT_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e5fb42dba6ff61035d44.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/zebraaa_zhang/ws_parallelController_test/build/parallelController_RT",
+		"source" : "/home/zebraaa_zhang/ws_parallelController_test/src/parallelController_RT"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

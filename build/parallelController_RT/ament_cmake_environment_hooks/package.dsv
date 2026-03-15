@@ -1,0 +1,4 @@
+source;share/parallelController_RT/local_setup.bash
+source;share/parallelController_RT/local_setup.dsv
+source;share/parallelController_RT/local_setup.sh
+source;share/parallelController_RT/local_setup.zsh
